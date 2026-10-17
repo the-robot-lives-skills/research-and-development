@@ -208,7 +208,7 @@ steps:
 ## Output Templates
 
 ### Experiment Log
-Use the template at `assets/experiment-log-template.md`.
+Use the template at `../assets/experiment-log-template.md`.
 
 ### Decision Memo
 ```markdown
